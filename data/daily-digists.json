@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-27",
+    "title": "Daily Di-Gist — 2026-12-27",
+    "summary": "Public repos reviewed: 13. 0 commits observed. 0 workflow failures observed.",
+    "path": "daily/2026-12-27.md",
+    "updated_at": "2026-12-27T09:07:36.286Z"
+  },
+  {
     "date": "2026-12-26",
     "title": "Daily Di-Gist — 2026-12-26",
     "summary": "Public repos reviewed: 13. 0 commits observed. 0 workflow failures observed.",
@@ -201,12 +208,5 @@
     "summary": "Public repos reviewed: 13. 0 commits observed. 0 workflow failures observed.",
     "path": "daily/2026-11-28.md",
     "updated_at": "2026-11-28T09:09:12.346Z"
-  },
-  {
-    "date": "2026-11-27",
-    "title": "Daily Di-Gist — 2026-11-27",
-    "summary": "Public repos reviewed: 13. 0 commits observed. 0 workflow failures observed.",
-    "path": "daily/2026-11-27.md",
-    "updated_at": "2026-11-27T09:09:49.402Z"
   }
 ]
